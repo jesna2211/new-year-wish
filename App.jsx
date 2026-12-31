@@ -17,7 +17,7 @@ function App() {
       <nav className="navbar">
         <button
           className={page === "home" ? "active" : ""}
-          onClick={() => goTo("home")}
+          onClick={() => goTo("home")} 
         >
           Home
         </button>
